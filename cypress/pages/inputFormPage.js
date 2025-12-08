@@ -37,8 +37,8 @@ removeChatWidget() {
 
   fillForm() {
     this.removeChatWidget();
-    cy.get(inputFormLocators.nameField).clear().type("Shubham Gupta");
-    cy.get(inputFormLocators.emailField).clear().type("shubham@example.com");
+    cy.get(inputFormLocators.nameField).clear().type("Bhagatsinh Kher");
+    cy.get(inputFormLocators.emailField).clear().type("bhagatsinh@example.com");
     cy.get(inputFormLocators.passwordField).clear().type("Password123!");
     cy.get(inputFormLocators.companyField).clear().type("My Company");
     cy.get(inputFormLocators.websiteField).clear().type("https://example.com");
@@ -47,7 +47,7 @@ removeChatWidget() {
     cy.get(inputFormLocators.address1Field).first().clear().type("Address Line 1");
     cy.get(inputFormLocators.address2Field).first().clear().type("Address Line 2");
     cy.get(inputFormLocators.stateField).clear().type("Rajasthan");
-    cy.get(inputFormLocators.zipField).clear().type("327001");
+    cy.get(inputFormLocators.zipField).clear().type("329001");
   }
 
   submitForm() {
